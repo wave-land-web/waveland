@@ -7,7 +7,7 @@ Setup, commands and the folder layout are in [README.md](README.md). The design 
 ## Working here
 
 - **Branches and PRs.** Never commit to `main`. Work goes on a branch, uncommitted, until Josh asks to commit.
-- **"Merge"** means: commit, push, open a PR, wait for the Netlify deploy preview check, merge with `gh pr merge <n> --merge --delete-branch`, then check out `main` and pull.
+- **"Merge"** means: commit, push, open a PR, wait for the checks (Code, Secrets, Packages and the Netlify deploy preview), merge with `gh pr merge <n> --merge --delete-branch`, then check out `main` and pull.
 - **Commit messages:** `(type): what changed, in plain words`, for example `(fix): …`, `(feature): …`, `(copy): …`, `(style): …`, `(docs): …`. Keep PR descriptions short and plain.
 - **No AI attribution** in commits, PRs or code comments.
 - **Check styling on a production build** (`npm run build`, then serve `dist`) or the deploy preview, not only `astro dev`. Production CSS loads in a different order.
