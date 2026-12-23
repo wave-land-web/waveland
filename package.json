@@ -26,7 +26,7 @@
     "@sanity/vision": "^6.16.0",
     "@tailwindcss/vite": "^4.3.3",
     "@wave-land-web/design": "github:wave-land-web/design#v1.1.0",
-    "astro": "^7.3.5",
+    "astro": "^7.5.3",
     "astro-icon": "^1.2.0",
     "astro-portabletext": "^1.0.1",
     "groq": "^6.17.0",
