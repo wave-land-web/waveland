@@ -13,6 +13,8 @@ export default tseslint.config(
     rules: {
       // Unused values are mistakes, except ones named with a leading underscore on purpose
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
+      // An empty catch is deliberate: the page still works when storage is blocked
+      'no-empty': ['error', { allowEmptyCatch: true }],
     },
   },
   {
@@ -21,8 +23,8 @@ export default tseslint.config(
     rules: { 'no-undef': 'off' },
   },
   {
-    // Astro's own generated reference
+    // Astro's own generated reference, and the empty interface that types locals
     files: ['src/env.d.ts'],
-    rules: { '@typescript-eslint/triple-slash-reference': 'off' },
+    rules: { '@typescript-eslint/triple-slash-reference': 'off', '@typescript-eslint/no-empty-object-type': 'off' },
   },
 )

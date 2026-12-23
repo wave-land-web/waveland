@@ -53,4 +53,8 @@ To change the design system, change it in that repo and tag a release, then bump
 
 ## Deploys
 
-Pushes to `main` deploy to production. Pull requests get a Netlify deploy preview.
+Pushes to `main` deploy to production. Pull requests get a Netlify deploy preview, and `.github/workflows/ci.yml` checks three things:
+
+- **Code:** types and lint.
+- **Secrets:** no passwords, keys or `.env` files in any commit ([Gitleaks](https://github.com/gitleaks/gitleaks), rules in `.gitleaks.toml`).
+- **Packages:** no new package with a critical security hole.
